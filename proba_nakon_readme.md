@@ -1,0 +1,1 @@
+Ovo je datoteka nastala nakon dodavanja readme na githubu.
