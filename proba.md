@@ -1,0 +1,1 @@
+Ovo je loklano spremljena datoteka koja će nadamo se otići i na github.
